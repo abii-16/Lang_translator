@@ -1,0 +1,8 @@
+offline_all_models/
+Helsinki_lang/local_models/
+mbart/mbart50_local/
+
+**pycache**/
+*.pyc
+.env
+.vscode/
